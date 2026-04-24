@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html lang="es">
+    <head>
+        <title>Formulario de compra de entradas</title>
+        <meta charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link href="css/styles.css" rel="stylesheet" type="text/css">
+        <script src="js/script.js"></script>
+        <meta name="viewport" content="width=device-width", initial scale="1">
+    </head> 
+    <body>
+        <header>
+            <section>
+                <h1>
+                    Compra de Entradas
+                </h1>
+                <form>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" placeholder="Escribe tu Nombre" required>
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" placeholder="Escribe tu correo" required>
+                    <label for="exposicion">Exposicion:</label>
+                    <select id="Exposicion">
+                        <option value="e1"Exposicion 1></option>
+                        <option value="e2"Exposicion 2></option>
+                        <option value="e3"Exposicion 3></option>
+                    </select>    
+                    <label for="Numero">Numero de entradas</label> 
+                    <input type="Numero" id="numero" min="1" max="10"
+                    placeholed="numero de entradas" required>
+                    <p>Coste total de entradas:<span id="coste"></span></p>
+                    <input type="submit" value="Comprar entradas">
+             </form>
+            </section>
+            <div id="modal">
+                <h2>
+                    La compra se ha realizado correctamente
+                </h2>
+                <ul>
+                    <li>Nombre: <span id="nom"></span></li>
+                    <li>Correo electronico: <span id="corr"></span></li>
+                    <li>Exposicion: <span id="num"></span></li>
+                    <li>Coste total><span id="ct"></span></li>
+                </ul>
+            </div>
+        </header>
+    </body>
+</html>
